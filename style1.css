@@ -1,0 +1,58 @@
+.card{
+    margin-top:50px;
+    
+}
+.card-body{
+    height:250px;
+}
+.card img{
+    height:200px;
+}
+
+.about{
+    background-color: #141515;
+    width:500px;
+    height:300px;
+    border-radius:15px;
+    margin-top:150px;
+    margin-left:100px;
+    color:#6a6a6a;
+    padding:10px;
+    box-shadow: 2px 2px #434343;
+}
+.carousel-item img{
+height:600px;
+}
+h1{
+    text-align: center;
+    color:#6a6a6a;
+
+}
+p{
+    color:#6a6a6a
+}
+.aboutcls{
+    border:3px solid #242323;
+    border-radius: 30px;
+    width:80%;
+    background-color: black;
+    padding:5px;
+    box-shadow:2px 2px #3c3b3b;
+
+}
+.zoom{
+    transition: transform 0.3s ease;
+}
+.zoom:hover{
+    transform: scale(1.2);
+}
+.zoom-map{
+    transition:transform 0.3s ease;
+}
+.zoom-map:hover{
+    transform: scale(1.2);
+}
+
+.visit-body{
+    height:80px;
+}
